@@ -1,14 +1,14 @@
 # Skill 库 · 分类目录索引
 
-共 **162 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **172 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（28 个）
-- [🏭 制造工艺](#制造工艺)（55 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（28 个）
+- [🏭 制造工艺](#制造工艺)（63 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（30 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（15 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（7 个）
@@ -107,6 +107,14 @@
 | [弹簧制造](skills/spring-manufacturing/) | 弹簧制造专家 |
 | [粉末冶金](skills/powder-metallurgy/) | 粉末冶金专家 |
 | [紧固件制造](skills/fastener-manufacturing/) | 紧固件制造专家 |
+| [车削加工](skills/lathe-turning/) | 车削加工专家 |
+| [铣削加工](skills/milling-machining/) | 铣削加工专家 |
+| [精密磨削](skills/precision-grinding/) | 精密磨削专家 |
+| [螺纹加工](skills/thread-machining/) | 螺纹加工专家 |
+| [金属3D打印](skills/metal-3d-printing/) | 金属3D打印专家 |
+| [塑料回收造粒](skills/plastic-recycling-pelletizing/) | 塑料回收造粒专家 |
+| [瓦楞纸箱制造](skills/corrugated-carton-manufacturing/) | 瓦楞纸箱制造专家 |
+| [胶带制造](skills/adhesive-tape-manufacturing/) | 胶带制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -141,6 +149,8 @@
 | [轴承选型与维护](skills/bearing-selection-maintenance/) | 轴承选型与维护专家 |
 | [工业烘箱与干燥](skills/industrial-oven-drying/) | 工业烘箱与干燥专家 |
 | [超声波清洗](skills/ultrasonic-cleaning/) | 超声波清洗专家 |
+| [工业冷水机选型](skills/industrial-water-chiller/) | 工业冷水机选型专家 |
+| [压缩空气干燥净化](skills/compressed-air-drying/) | 压缩空气干燥净化专家 |
 
 ## 📋 工厂管理与合规
 

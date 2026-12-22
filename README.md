@@ -1,18 +1,18 @@
 # Skill 库 · 分类目录索引
 
-共 **224 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **234 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（33 个）
-- [🏭 制造工艺](#制造工艺)（98 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（37 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（35 个）
+- [🏭 制造工艺](#制造工艺)（102 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
-- [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
+- [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
 - [🤖 AI与内容创作](#AI与内容创作)（8 个）
-- [🌱 生活与学习](#生活与学习)（13 个）
+- [🌱 生活与学习](#生活与学习)（14 个）
 
 ## 🖨️ 印刷与表面处理
 
@@ -51,6 +51,8 @@
 | [柔版印刷](skills/flexographic-printing/) | 柔版印刷专家 |
 | [凹版印刷](skills/gravure-printing/) | 凹版印刷专家 |
 | [胶版印刷](skills/offset-printing/) | 胶版印刷专家 |
+| [大幅面喷绘](skills/large-format-inkjet-printing/) | 大幅面喷绘专家 |
+| [热敏纸制造](skills/thermal-paper-manufacturing/) | 热敏纸制造专家 |
 
 ## 🏭 制造工艺
 
@@ -155,6 +157,10 @@
 | [地坪漆施工](skills/epoxy-flooring/) | 地坪漆施工专家 |
 | [防水工程](skills/waterproofing-engineering/) | 防水工程专家 |
 | [幕墙安装](skills/curtain-wall-installation/) | 幕墙安装专家 |
+| [涂料制造](skills/paint-coatings-manufacturing/) | 涂料制造专家 |
+| [电缆制造](skills/cable-manufacturing/) | 电缆制造专家 |
+| [变压器制造](skills/transformer-manufacturing/) | 变压器制造专家 |
+| [茶叶加工](skills/tea-processing/) | 茶叶加工专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -198,6 +204,8 @@
 | [泳池维护](skills/swimming-pool-maintenance/) | 泳池维护专家 |
 | [自动扶梯维护](skills/escalator-maintenance/) | 自动扶梯维护专家 |
 | [管道安装](skills/pipeline-installation/) | 管道安装专家 |
+| [充电桩安装运维](skills/ev-charger-installation/) | 充电桩安装运维专家 |
+| [风力发电机维护](skills/wind-turbine-maintenance/) | 风力发电机维护专家 |
 
 ## 📋 工厂管理与合规
 
@@ -244,6 +252,7 @@
 | [越南生活办事](skills/vietnam-life/) | 越南生活办事专家 |
 | [越南语学习](skills/vietnamese-learning/) | 越南语学习专家 |
 | [直播带货运营](skills/livestream-commerce/) | 直播带货运营专家 |
+| [展会参展获客](skills/trade-show-exhibition/) | 展会参展获客专家 |
 
 ## 🤖 AI与内容创作
 
@@ -275,6 +284,7 @@
 | [家电维修基础](skills/home-appliance-repair/) | 家电维修基础专家 |
 | [钟表维修](skills/watch-repair/) | 钟表维修专家 |
 | [园林绿化养护](skills/landscaping-maintenance/) | 园林绿化养护专家 |
+| [咖啡烘焙](skills/coffee-roasting/) | 咖啡烘焙专家 |
 
 ## 安装
 

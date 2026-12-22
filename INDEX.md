@@ -1,18 +1,18 @@
 # Skill 库 · 分类目录索引
 
-共 **214 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **224 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（33 个）
-- [🏭 制造工艺](#制造工艺)（91 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（36 个）
+- [🏭 制造工艺](#制造工艺)（98 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（37 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（8 个）
-- [🌱 生活与学习](#生活与学习)（11 个）
+- [🌱 生活与学习](#生活与学习)（13 个）
 
 ## 🖨️ 印刷与表面处理
 
@@ -148,6 +148,13 @@
 | [头盔制造](skills/helmet-manufacturing/) | 头盔制造专家 |
 | [劳保手套制造](skills/work-gloves-manufacturing/) | 劳保手套制造专家 |
 | [口罩制造](skills/mask-manufacturing/) | 口罩制造专家 |
+| [灭火器制造](skills/fire-extinguisher-manufacturing/) | 灭火器制造专家 |
+| [乐器制造](skills/musical-instrument-manufacturing/) | 乐器制造专家 |
+| [锁具制造](skills/lock-manufacturing/) | 锁具制造专家 |
+| [阀门制造](skills/valve-manufacturing/) | 阀门制造专家 |
+| [地坪漆施工](skills/epoxy-flooring/) | 地坪漆施工专家 |
+| [防水工程](skills/waterproofing-engineering/) | 防水工程专家 |
+| [幕墙安装](skills/curtain-wall-installation/) | 幕墙安装专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -190,6 +197,7 @@
 | [地暖系统维护](skills/floor-heating-system/) | 地暖系统维护专家 |
 | [泳池维护](skills/swimming-pool-maintenance/) | 泳池维护专家 |
 | [自动扶梯维护](skills/escalator-maintenance/) | 自动扶梯维护专家 |
+| [管道安装](skills/pipeline-installation/) | 管道安装专家 |
 
 ## 📋 工厂管理与合规
 
@@ -265,6 +273,8 @@
 | [自行车维修保养](skills/bicycle-maintenance/) | 自行车维修保养专家 |
 | [摩托车维修保养](skills/motorcycle-maintenance/) | 摩托车维修保养专家 |
 | [家电维修基础](skills/home-appliance-repair/) | 家电维修基础专家 |
+| [钟表维修](skills/watch-repair/) | 钟表维修专家 |
+| [园林绿化养护](skills/landscaping-maintenance/) | 园林绿化养护专家 |
 
 ## 安装
 

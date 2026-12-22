@@ -1,14 +1,14 @@
 # Skill 库 · 分类目录索引
 
-共 **152 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **162 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（26 个）
-- [🏭 制造工艺](#制造工艺)（51 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（24 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（28 个）
+- [🏭 制造工艺](#制造工艺)（55 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（28 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（15 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（7 个）
@@ -44,6 +44,8 @@
 | [水转印（Water Transfer / Hydrographics）](skills/water-transfer/) | 水转印问题时使用：水披覆膜、活化剂、浸泡水温、图案拉伸破裂附着等故障排查、材质前处理、成本估算 |
 | [胶水粘接](skills/adhesive-bonding/) | 胶水粘接专家 |
 | [等离子表面处理](skills/plasma-surface-treatment/) | 等离子表面处理专家 |
+| [数码纺织印花](skills/digital-textile-printing/) | 数码纺织印花专家 |
+| [卷筒标签印刷](skills/roll-label-printing/) | 卷筒标签印刷专家 |
 
 ## 🏭 制造工艺
 
@@ -101,6 +103,10 @@
 | [文具制造](skills/stationery-manufacturing/) | 文具制造专家 |
 | [线切割与电火花](skills/wire-edm-machining/) | 线切割与电火花专家 |
 | [激光焊接](skills/laser-welding/) | 激光焊接专家 |
+| [齿轮加工](skills/gear-machining/) | 齿轮加工专家 |
+| [弹簧制造](skills/spring-manufacturing/) | 弹簧制造专家 |
+| [粉末冶金](skills/powder-metallurgy/) | 粉末冶金专家 |
+| [紧固件制造](skills/fastener-manufacturing/) | 紧固件制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -131,6 +137,10 @@
 | [3D扫描与逆向工程](skills/3d-scanning-reverse-engineering/) | 3D扫描与逆向工程专家 |
 | [工业冷水机维护](skills/industrial-chiller-maintenance/) | 工业冷水机维护专家 |
 | [真空系统维护](skills/vacuum-system-maintenance/) | 真空系统维护专家 |
+| [液压系统维护](skills/hydraulic-system-maintenance/) | 液压系统维护专家 |
+| [轴承选型与维护](skills/bearing-selection-maintenance/) | 轴承选型与维护专家 |
+| [工业烘箱与干燥](skills/industrial-oven-drying/) | 工业烘箱与干燥专家 |
+| [超声波清洗](skills/ultrasonic-cleaning/) | 超声波清洗专家 |
 
 ## 📋 工厂管理与合规
 

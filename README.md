@@ -1,14 +1,14 @@
 # Skill 库 · 分类目录索引
 
-共 **172 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **182 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（28 个）
-- [🏭 制造工艺](#制造工艺)（63 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（30 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（29 个）
+- [🏭 制造工艺](#制造工艺)（70 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（32 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（15 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（7 个）
@@ -46,6 +46,7 @@
 | [等离子表面处理](skills/plasma-surface-treatment/) | 等离子表面处理专家 |
 | [数码纺织印花](skills/digital-textile-printing/) | 数码纺织印花专家 |
 | [卷筒标签印刷](skills/roll-label-printing/) | 卷筒标签印刷专家 |
+| [印刷制版](skills/printing-plate-making/) | 印刷制版专家 |
 
 ## 🏭 制造工艺
 
@@ -115,6 +116,13 @@
 | [塑料回收造粒](skills/plastic-recycling-pelletizing/) | 塑料回收造粒专家 |
 | [瓦楞纸箱制造](skills/corrugated-carton-manufacturing/) | 瓦楞纸箱制造专家 |
 | [胶带制造](skills/adhesive-tape-manufacturing/) | 胶带制造专家 |
+| [塑料薄膜吹膜](skills/plastic-film-blowing/) | 塑料薄膜吹膜专家 |
+| [无纺布制造](skills/nonwoven-fabric-manufacturing/) | 无纺布制造专家 |
+| [纸袋制造](skills/paper-bag-manufacturing/) | 纸袋制造专家 |
+| [铝型材挤压](skills/aluminum-profile-extrusion/) | 铝型材挤压专家 |
+| [SMT贴片组装](skills/pcb-assembly-smt/) | SMT贴片组装专家 |
+| [线束加工](skills/cable-wire-harness/) | 线束加工专家 |
+| [电机制造](skills/motor-manufacturing/) | 电机制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -151,6 +159,8 @@
 | [超声波清洗](skills/ultrasonic-cleaning/) | 超声波清洗专家 |
 | [工业冷水机选型](skills/industrial-water-chiller/) | 工业冷水机选型专家 |
 | [压缩空气干燥净化](skills/compressed-air-drying/) | 压缩空气干燥净化专家 |
+| [水泵维护](skills/pump-maintenance/) | 水泵维护专家 |
+| [发电机维护](skills/generator-maintenance/) | 发电机维护专家 |
 
 ## 📋 工厂管理与合规
 

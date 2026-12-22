@@ -1,18 +1,18 @@
 # Skill 库 · 分类目录索引
 
-共 **142 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **151 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（26 个）
-- [🏭 制造工艺](#制造工艺)（49 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（21 个）
-- [📋 工厂管理与合规](#工厂管理与合规)（13 个）
-- [🌏 中越与跨境贸易](#中越与跨境贸易)（17 个）
-- [🤖 AI与内容创作](#AI与内容创作)（7 个）
-- [🌱 生活与学习](#生活与学习)（9 个）
+- [🏭 制造工艺](#制造工艺)（51 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（24 个）
+- [📋 工厂管理与合规](#工厂管理与合规)（15 个）
+- [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
+- [🤖 AI与内容创作](#AI与内容创作)（6 个）
+- [🌱 生活与学习](#生活与学习)（11 个）
 
 ## 🖨️ 印刷与表面处理
 
@@ -99,6 +99,8 @@
 | [床垫寝具制造](skills/mattress-bedding/) | 床垫寝具制造专家 |
 | [宠物用品制造](skills/pet-products-manufacturing/) | 宠物用品制造专家 |
 | [文具制造](skills/stationery-manufacturing/) | 文具制造专家 |
+| [线切割与电火花](skills/wire-edm-machining/) | 线切割与电火花专家 |
+| [激光焊接](skills/laser-welding/) | 激光焊接专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -126,6 +128,9 @@
 | [水处理设备](skills/water-treatment-equipment/) | 水处理设备专家 |
 | [空调维护](skills/air-conditioning-maintenance/) | 空调维护专家 |
 | [电梯维护](skills/elevator-maintenance/) | 电梯维护专家 |
+| [3D扫描与逆向工程](skills/3d-scanning-reverse-engineering/) | 3D扫描与逆向工程专家 |
+| [工业冷水机维护](skills/industrial-chiller-maintenance/) | 工业冷水机维护专家 |
+| [真空系统维护](skills/vacuum-system-maintenance/) | 真空系统维护专家 |
 
 ## 📋 工厂管理与合规
 
@@ -145,6 +150,8 @@
 
 | [玩具安全检测](skills/toy-safety-testing/) | 玩具安全检测专家 |
 | [食品包装安全](skills/food-packaging-safety/) | 食品包装安全专家 |
+| [无尘车间管理](skills/cleanroom-management/) | 无尘车间管理专家 |
+| [危化品仓储管理](skills/hazardous-chemical-storage/) | 危化品仓储管理专家 |
 
 ## 🌏 中越与跨境贸易
 
@@ -167,6 +174,7 @@
 | [推流/流量增长](skills/traffic-growth/) | 推流/流量增长专家 |
 | [越南生活办事](skills/vietnam-life/) | 越南生活办事专家 |
 | [越南语学习](skills/vietnamese-learning/) | 越南语学习专家 |
+| [直播带货运营](skills/livestream-commerce/) | 直播带货运营专家 |
 
 ## 🤖 AI与内容创作
 
@@ -193,6 +201,8 @@
 | [签证办理](skills/visa-guide/) | 签证办理专家 |
 | [乐器维护](skills/musical-instrument-maintenance/) | 乐器维护专家 |
 | [自行车维修保养](skills/bicycle-maintenance/) | 自行车维修保养专家 |
+| [摩托车维修保养](skills/motorcycle-maintenance/) | 摩托车维修保养专家 |
+| [家电维修基础](skills/home-appliance-repair/) | 家电维修基础专家 |
 
 ## 安装
 

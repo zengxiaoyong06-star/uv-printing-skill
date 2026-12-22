@@ -1,6 +1,6 @@
 # Skill 库 · 分类目录索引
 
-共 **141 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **142 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
@@ -11,7 +11,7 @@
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（21 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（13 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（17 个）
-- [🤖 AI与内容创作](#AI与内容创作)（6 个）
+- [🤖 AI与内容创作](#AI与内容创作)（7 个）
 - [🌱 生活与学习](#生活与学习)（9 个）
 
 ## 🖨️ 印刷与表面处理
@@ -178,6 +178,7 @@
 | [提示词生成](skills/prompt-generation/) | 提示词生成专家 |
 | [Prompt Generator 提示词生成](skills/prompt-generator/) | 生成、优化、改写提示词 |
 | [短视频剪辑](skills/short-video-editing/) | 短视频剪辑专家 |
+| [Skill Router 自动调用](skills/skill-router/) | 提需求自动匹配并调用最合适的skill |
 
 ## 🌱 生活与学习
 

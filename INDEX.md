@@ -1,6 +1,6 @@
 # Skill 库 · 分类目录索引
 
-共 **192 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **194 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
@@ -9,9 +9,9 @@
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（29 个）
 - [🏭 制造工艺](#制造工艺)（80 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（32 个）
-- [📋 工厂管理与合规](#工厂管理与合规)（15 个）
+- [📋 工厂管理与合规](#工厂管理与合规)（16 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
-- [🤖 AI与内容创作](#AI与内容创作)（7 个）
+- [🤖 AI与内容创作](#AI与内容创作)（8 个）
 - [🌱 生活与学习](#生活与学习)（11 个）
 
 ## 🖨️ 印刷与表面处理
@@ -184,6 +184,7 @@
 | [消防安全](skills/fire-safety/) | 消防安全专家 |
 | [ISO9001内审](skills/iso9001-audit/) | ISO9001内审专家 |
 | [MES生产管理](skills/mes-production/) | MES生产管理专家 |
+| [生产计划工作流](skills/production-planning-workflow/) | 订单评审/MPS/MRP/产能负荷/齐套/排程/插单影响评估 |
 | [职业健康](skills/occupational-health/) | 职业健康专家 |
 | [供应商审核](skills/supplier-audit/) | 供应商审核专家 |
 | [仓库管理](skills/warehouse-management/) | 仓库管理专家 |
@@ -228,6 +229,7 @@
 | [短视频剪辑](skills/short-video-editing/) | 短视频剪辑专家 |
 | [Skill Router 自动调用](skills/skill-router/) | 提需求自动匹配并调用最合适的skill |
 
+| [视频工作流](skills/video-workflow/) | 选题/脚本/分镜/制作/剪辑/封面/发布/复盘全流程 |
 ## 🌱 生活与学习
 
 | Skill | 一句话介绍 |

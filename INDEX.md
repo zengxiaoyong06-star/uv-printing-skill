@@ -1,0 +1,179 @@
+# Skill 库 · 分类目录索引
+
+共 **121 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+
+网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
+
+## 分类总览
+
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（24 个）
+- [🏭 制造工艺](#制造工艺)（38 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（18 个）
+- [📋 工厂管理与合规](#工厂管理与合规)（11 个）
+- [🌏 中越与跨境贸易](#中越与跨境贸易)（17 个）
+- [🤖 AI与内容创作](#AI与内容创作)（6 个）
+- [🌱 生活与学习](#生活与学习)（7 个）
+
+## 🖨️ 印刷与表面处理
+
+| Skill | 一句话介绍 |
+|---|---|
+| [阳极氧化](skills/anodizing/) | 阳极氧化专家 |
+| [表面拉丝](skills/brushed-finish/) | 表面拉丝专家 |
+| [色彩管理](skills/color-management/) | 印刷色彩管理时使用：ICC曲线与RIP设置、显示器/打印机校准、专色与四色转换、色差ΔE判定、打样与量产一致性、不同承印 |
+| [模切（Die Cutting）](skills/die-cutting/) | 模切问题时使用：刀模制作、压痕爆线、毛边连点、套位不准、排废困难等故障排查、材料选型、成本估算 |
+| [电镀（Electroplating）](skills/electroplating/) | 电镀问题时使用：镀种选型、前处理、电流密度、烧焦麻点起皮露底等故障排查、塑料电镀、环保合规、成本估算 |
+| [植绒（Flocking）](skills/flocking/) | 植绒问题时使用：静电植绒、绒毛选型、胶水、掉毛露底结块等故障排查、材质适配、成本估算 |
+| [热转印（Heat Transfer）](skills/heat-transfer/) | 热转印问题时使用：热升华、热转印膜/烫画、温度时间压力、色差掉色开裂等故障排查、材质适配、成本估算 |
+| [烫金（Hot Foil Stamping）](skills/hot-foil-stamping/) | 烫金问题时使用：电化铝选型、烫金版、温度压力速度、糊版掉金露底飞金等故障排查、材质附着、成本估算 |
+| [墨水选型](skills/ink-selection/) | 印刷墨水选型时使用：UV/弱溶剂/水性/热转印/丝印墨水与承印物、喷头、固化方式的匹配，柔韧性/附着/耐候/气味/成本对 |
+| [覆膜（Lamination）](skills/lamination/) | 覆膜问题时使用：光膜哑膜触感膜选型、热覆冷覆、起泡起皱脱膜卷曲等故障排查、膜后加工、成本估算 |
+| [移印（Pad Printing）](skills/pad-printing/) | 移印问题时使用：钢板蚀刻、硅胶头选型、油墨稀释与干燥、套印定位、图案变形缺边针孔拉丝等故障排查、材质附着、成本估算 |
+| [抛光打磨](skills/polishing-grinding/) | 抛光打磨专家 |
+| [粉末喷涂](skills/powder-coating/) | 粉末喷涂专家 |
+| [印刷印前检查](skills/prepress-check/) | 印刷印前检查专家 |
+| [印刷报价核算](skills/print-quotation/) | 印刷报价核算时使用：材料/墨水/工时/损耗/后道/包装/运费的透明成本拆解，拼版利用率与起订量阶梯价，打样费与改版费口径 |
+| [丝印（Screen Printing）](skills/screen-printing/) | 丝网印刷问题时使用：网版目数张力、感光胶制版、刮刀角度压力、油墨粘度、堵网漏墨锯齿鬼影套印等故障排查、承印材质适配、成本 |
+| [丝网印刷油墨](skills/screen-printing-ink/) | 丝网印刷油墨专家 |
+| [喷涂（Spray Coating）](skills/spray-coating/) | 喷涂问题时使用：喷枪口径气压、涂料粘度稀释、走枪距离速度、流挂橘皮针孔颗粒色差等故障排查、底材前处理、膜厚与成本估算 |
+| [纺织印花](skills/textile-printing/) | 纺织印花专家 |
+| [UV固化设备维护](skills/uv-curing-equipment/) | UV固化设备维护专家 |
+| [UV DTF 水晶标](skills/uv-dtf/) | UV DTF水晶标问题时使用：AB膜/胶水/白墨参数、掉胶露边气泡拉丝粘连等故障排查、转印贴合手法、材质适配、成本与报价 |
+| [UV 打印工艺](skills/uv-printing/) | UV打印工艺专家 |
+| [真空镀（Vacuum Metallizing / PVD）](skills/vacuum-metallizing/) | 真空镀问题时使用：蒸发镀/磁控溅射、底漆面漆、发彩脱膜麻点等故障排查、塑料真空镀、成本估算 |
+| [水转印（Water Transfer / Hydrographics）](skills/water-transfer/) | 水转印问题时使用：水披覆膜、活化剂、浸泡水温、图案拉伸破裂附着等故障排查、材质前处理、成本估算 |
+
+## 🏭 制造工艺
+
+| Skill | 一句话介绍 |
+|---|---|
+| [3D打印后处理](skills/3d-print-postprocessing/) | 3D打印后处理专家 |
+| [竹藤编织](skills/bamboo-rattan-craft/) | 竹藤编织专家 |
+| [吹塑成型](skills/blow-molding/) | 吹塑成型专家 |
+| [蜡烛制作](skills/candle-making/) | 蜡烛制作专家 |
+| [陶瓷施釉](skills/ceramics-glazing/) | 陶瓷施釉专家 |
+| [CNC加工](skills/cnc-machining/) | CNC加工专家 |
+| [压铸](skills/die-casting/) | 压铸专家 |
+| [植发工艺](skills/doll-hair-rooting/) | 植发工艺专家 |
+| [刺绣工艺](skills/embroidery-process/) | 刺绣工艺专家 |
+| [挤出成型](skills/extrusion-molding/) | 挤出成型专家 |
+| [玻璃钢复合材料](skills/fiberglass-composites/) | 玻璃钢复合材料专家 |
+| [发泡成型](skills/foam-molding/) | 发泡成型专家 |
+| [锻造](skills/forging/) | 锻造专家 |
+| [玻璃加工](skills/glass-processing/) | 玻璃加工专家 |
+| [热处理](skills/heat-treatment/) | 热处理专家 |
+| [注塑缺陷（Injection Molding Defects）](skills/injection-defects/) | 注塑成型缺陷时使用：缩水、飞边、缺胶短射、熔接线、银纹、烧焦、翘曲变形、粘模顶白等症状排查，料温模温压力速度保压冷却参数 |
+| [塑胶模具维护](skills/injection-mold-maintenance/) | 塑胶模具维护专家 |
+| [注塑成型参数](skills/injection-molding-params/) | 注塑成型参数专家 |
+| [治具定位（Jig & Fixture）](skills/jig-fixture/) | 治具夹具定位问题时使用：定位基准与六点定位、重复定位精度、夹紧变形、套印/加工/装配/检测治具设计要点、材料选型、定位不 |
+| [激光雕刻切割](skills/laser-engraving-cutting/) | 激光雕刻切割专家 |
+| [皮革工艺](skills/leather-craft/) | 皮革工艺专家 |
+| [五金冲压](skills/metal-stamping/) | 五金冲压专家 |
+| [包装结构（Packaging Structure）](skills/packaging-structure/) | 包装结构问题时使用：盒型刀模、纸张克重、开料拼版、成型爆线、运输抗压、成本核算 |
+| [废纸制浆](skills/paper-recycling-pulping/) | 废纸制浆专家 |
+| [车缝毛绒](skills/plush-sewing/) | 车缝毛绒专家 |
+| [树脂滴胶](skills/resin-epoxy-craft/) | 树脂滴胶专家 |
+| [滚塑成型](skills/rotational-molding/) | 滚塑成型专家 |
+| [橡胶硫化](skills/rubber-vulcanization/) | 橡胶硫化专家 |
+| [钣金折弯](skills/sheet-metal-bending/) | 钣金折弯专家 |
+| [硅胶制品](skills/silicone-products/) | 硅胶制品专家 |
+| [手工皂与化妆品制造](skills/soap-cosmetics-manufacturing/) | 手工皂与化妆品制造专家 |
+| [搪胶工艺](skills/soft-vinyl-rotocasting/) | 搪胶工艺专家 |
+| [石材加工](skills/stone-processing/) | 石材加工专家 |
+| [吸塑成型](skills/thermoforming/) | 吸塑成型专家 |
+| [玩具制造工艺](skills/toy-manufacturing/) | 玩具制造工艺专家 |
+| [超声波焊接（Ultrasonic Welding）](skills/ultrasonic-welding/) | 超声波焊接问题时使用：焊头模具、能量导向筋、焊接参数、溢料虚焊开裂等故障排查、塑料选型、成本估算 |
+| [焊接工艺](skills/welding-process/) | 焊接工艺专家 |
+| [木工家具](skills/woodworking-furniture/) | 木工家具专家 |
+
+## ⚙️ 设备自动化与维护
+
+| Skill | 一句话介绍 |
+|---|---|
+| [空压机维护](skills/air-compressor-maintenance/) | 空压机维护专家 |
+| [条码RFID](skills/barcode-rfid/) | 条码RFID专家 |
+| [锅炉维护](skills/boiler-maintenance/) | 锅炉维护专家 |
+| [传送带](skills/conveyor-system/) | 传送带专家 |
+| [设备点检TPM](skills/equipment-tpm/) | 设备点检TPM专家 |
+| [叉车维护](skills/forklift-maintenance/) | 叉车维护专家 |
+| [工业机器人基础](skills/industrial-robot-basics/) | 工业机器人基础专家 |
+| [喷码机](skills/inkjet-coding/) | 喷码机专家 |
+| [贴标机](skills/labeling-machine/) | 贴标机专家 |
+| [工业相机视觉检测](skills/machine-vision-inspection/) | 工业相机视觉检测专家 |
+| [包装机](skills/packaging-machine/) | 包装机专家 |
+| [PLC基础](skills/plc-basics/) | PLC基础专家 |
+| [气动元件](skills/pneumatic-components/) | 气动元件专家 |
+| [传感器选型](skills/sensor-selection/) | 传感器选型专家 |
+| [伺服电机](skills/servo-motor/) | 伺服电机专家 |
+| [静电除尘](skills/static-elimination-dust/) | 静电除尘专家 |
+| [变频器](skills/variable-frequency-drive/) | 变频器专家 |
+| [称重计量](skills/weighing-metrology/) | 称重计量专家 |
+
+## 📋 工厂管理与合规
+
+| Skill | 一句话介绍 |
+|---|---|
+| [条码追溯](skills/barcode-traceability/) | 条码追溯专家 |
+| [环保废水废气](skills/environmental-compliance/) | 环保废水废气专家 |
+| [ERP库存管理](skills/erp-inventory/) | ERP库存管理专家 |
+| [工厂质检与5S](skills/factory-qc/) | 工厂质检与5S时使用：来料/过程/出货检验标准与抽样、缺陷分类与判定、首件确认与巡检、5S整理整顿清扫清洁素养落地、质检 |
+| [工厂安全生产](skills/factory-safety/) | 工厂安全生产专家 |
+| [消防安全](skills/fire-safety/) | 消防安全专家 |
+| [ISO9001内审](skills/iso9001-audit/) | ISO9001内审专家 |
+| [MES生产管理](skills/mes-production/) | MES生产管理专家 |
+| [职业健康](skills/occupational-health/) | 职业健康专家 |
+| [供应商审核](skills/supplier-audit/) | 供应商审核专家 |
+| [仓库管理](skills/warehouse-management/) | 仓库管理专家 |
+
+## 🌏 中越与跨境贸易
+
+| Skill | 一句话介绍 |
+|---|---|
+| [亚马逊运营](skills/amazon-operations/) | 亚马逊运营专家 |
+| [中越工厂沟通](skills/cn-vn-factory/) | 中越工厂沟通专家 |
+| [中越物流清关](skills/cn-vn-logistics/) | 中越跨境物流清关时使用：陆运口岸/海运/空运/快递路线选择、报关单证清单、HS编码与税费核实路径、原产地证与优惠关税、敏 |
+| [冷链物流](skills/cold-chain-logistics/) | 冷链物流专家 |
+| [合同审核基础](skills/contract-review-basics/) | 合同审核基础专家 |
+| [跨境电商选品](skills/cross-border-product-selection/) | 跨境电商选品专家 |
+| [报关实务](skills/customs-declaration/) | 报关实务专家 |
+| [外贸单证](skills/foreign-trade-documents/) | 外贸单证专家 |
+| [独立站运营](skills/independent-store/) | 独立站运营专家 |
+| [海外仓运营](skills/overseas-warehouse/) | 海外仓运营专家 |
+| [专利检索](skills/patent-search/) | 专利检索专家 |
+| [收款结汇](skills/payment-settlement/) | 收款结汇专家 |
+| [TikTok小店运营](skills/tiktok-shop/) | TikTok小店运营专家 |
+| [商标注册](skills/trademark-registration/) | 商标注册专家 |
+| [推流/流量增长](skills/traffic-growth/) | 推流/流量增长专家 |
+| [越南生活办事](skills/vietnam-life/) | 越南生活办事专家 |
+| [越南语学习](skills/vietnamese-learning/) | 越南语学习专家 |
+
+## 🤖 AI与内容创作
+
+| Skill | 一句话介绍 |
+|---|---|
+| [AI生图](skills/ai-image-generation/) | AI生图专家 |
+| [数据分析报表](skills/data-analysis-reporting/) | 数据分析报表专家 |
+| [手机摄影](skills/mobile-photography/) | 手机摄影专家 |
+| [提示词生成](skills/prompt-generation/) | 提示词生成专家 |
+| [Prompt Generator 提示词生成](skills/prompt-generator/) | 生成、优化、改写提示词 |
+| [短视频剪辑](skills/short-video-editing/) | 短视频剪辑专家 |
+
+## 🌱 生活与学习
+
+| Skill | 一句话介绍 |
+|---|---|
+| [驾照考试](skills/driving-license/) | 驾照考试专家 |
+| [英语口语陪练](skills/english-speaking-coach/) | 英语口语陪练专家 |
+| [健身减脂](skills/fitness-fat-loss/) | 健身减脂专家 |
+| [记账理财](skills/personal-finance-bookkeeping/) | 记账理财专家 |
+| [租房指南](skills/renting-guide/) | 租房指南专家 |
+| [睡眠改善](skills/sleep-improvement/) | 睡眠改善专家 |
+| [签证办理](skills/visa-guide/) | 签证办理专家 |
+
+## 安装
+
+把需要的 `skills/<name>/` 目录复制到你的 Agent skills 目录，或让 Agent 指向本仓库对应目录。
+
+## License
+
+MIT

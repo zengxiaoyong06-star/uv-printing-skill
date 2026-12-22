@@ -1,18 +1,18 @@
 # Skill 库 · 分类目录索引
 
-共 **131 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **141 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（24 个）
-- [🏭 制造工艺](#制造工艺)（43 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（26 个）
+- [🏭 制造工艺](#制造工艺)（49 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（21 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（13 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（17 个）
 - [🤖 AI与内容创作](#AI与内容创作)（6 个）
-- [🌱 生活与学习](#生活与学习)（7 个）
+- [🌱 生活与学习](#生活与学习)（9 个）
 
 ## 🖨️ 印刷与表面处理
 
@@ -42,6 +42,8 @@
 | [UV 打印工艺](skills/uv-printing/) | UV打印工艺专家 |
 | [真空镀（Vacuum Metallizing / PVD）](skills/vacuum-metallizing/) | 真空镀问题时使用：蒸发镀/磁控溅射、底漆面漆、发彩脱膜麻点等故障排查、塑料真空镀、成本估算 |
 | [水转印（Water Transfer / Hydrographics）](skills/water-transfer/) | 水转印问题时使用：水披覆膜、活化剂、浸泡水温、图案拉伸破裂附着等故障排查、材质前处理、成本估算 |
+| [胶水粘接](skills/adhesive-bonding/) | 胶水粘接专家 |
+| [等离子表面处理](skills/plasma-surface-treatment/) | 等离子表面处理专家 |
 
 ## 🏭 制造工艺
 
@@ -91,6 +93,12 @@
 | [LED照明制造](skills/led-lighting-manufacturing/) | LED照明制造专家 |
 | [光伏组件制造](skills/solar-panel-manufacturing/) | 光伏组件制造专家 |
 | [电池包组装](skills/battery-pack-assembly/) | 电池包组装专家 |
+| [染整工艺](skills/textile-dyeing-finishing/) | 染整工艺专家 |
+| [首饰制造](skills/jewelry-manufacturing/) | 首饰制造专家 |
+| [眼镜制造](skills/eyewear-manufacturing/) | 眼镜制造专家 |
+| [床垫寝具制造](skills/mattress-bedding/) | 床垫寝具制造专家 |
+| [宠物用品制造](skills/pet-products-manufacturing/) | 宠物用品制造专家 |
+| [文具制造](skills/stationery-manufacturing/) | 文具制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -182,6 +190,8 @@
 | [租房指南](skills/renting-guide/) | 租房指南专家 |
 | [睡眠改善](skills/sleep-improvement/) | 睡眠改善专家 |
 | [签证办理](skills/visa-guide/) | 签证办理专家 |
+| [乐器维护](skills/musical-instrument-maintenance/) | 乐器维护专家 |
+| [自行车维修保养](skills/bicycle-maintenance/) | 自行车维修保养专家 |
 
 ## 安装
 

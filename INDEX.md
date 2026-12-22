@@ -1,14 +1,14 @@
 # Skill 库 · 分类目录索引
 
-共 **194 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **204 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（29 个）
-- [🏭 制造工艺](#制造工艺)（80 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（32 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（33 个）
+- [🏭 制造工艺](#制造工艺)（83 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（35 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（16 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（8 个）
@@ -47,6 +47,10 @@
 | [数码纺织印花](skills/digital-textile-printing/) | 数码纺织印花专家 |
 | [卷筒标签印刷](skills/roll-label-printing/) | 卷筒标签印刷专家 |
 | [印刷制版](skills/printing-plate-making/) | 印刷制版专家 |
+| [印后装订](skills/bookbinding/) | 印后装订专家 |
+| [柔版印刷](skills/flexographic-printing/) | 柔版印刷专家 |
+| [凹版印刷](skills/gravure-printing/) | 凹版印刷专家 |
+| [胶版印刷](skills/offset-printing/) | 胶版印刷专家 |
 
 ## 🏭 制造工艺
 
@@ -133,6 +137,9 @@
 | [刷子制造](skills/brush-manufacturing/) | 刷子制造专家 |
 | [保温杯制造](skills/thermos-bottle-manufacturing/) | 保温杯制造专家 |
 | [瓷砖制造](skills/ceramic-tile-manufacturing/) | 瓷砖制造专家 |
+| [牙科技工制作](skills/dental-lab-craft/) | 牙科技工制作专家 |
+| [纸杯制造](skills/paper-cup-manufacturing/) | 纸杯制造专家 |
+| [瓶盖制造](skills/plastic-cap-closure/) | 瓶盖制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -171,6 +178,9 @@
 | [压缩空气干燥净化](skills/compressed-air-drying/) | 压缩空气干燥净化专家 |
 | [水泵维护](skills/pump-maintenance/) | 水泵维护专家 |
 | [发电机维护](skills/generator-maintenance/) | 发电机维护专家 |
+| [商用厨房设备维护](skills/commercial-kitchen-equipment/) | 商用厨房设备维护专家 |
+| [地暖系统维护](skills/floor-heating-system/) | 地暖系统维护专家 |
+| [泳池维护](skills/swimming-pool-maintenance/) | 泳池维护专家 |
 
 ## 📋 工厂管理与合规
 

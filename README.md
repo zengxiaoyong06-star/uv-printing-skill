@@ -1,15 +1,15 @@
 # Skill 库 · 分类目录索引
 
-共 **121 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **131 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（24 个）
-- [🏭 制造工艺](#制造工艺)（38 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（18 个）
-- [📋 工厂管理与合规](#工厂管理与合规)（11 个）
+- [🏭 制造工艺](#制造工艺)（43 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（21 个）
+- [📋 工厂管理与合规](#工厂管理与合规)（13 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（17 个）
 - [🤖 AI与内容创作](#AI与内容创作)（6 个）
 - [🌱 生活与学习](#生活与学习)（7 个）
@@ -86,6 +86,12 @@
 | [焊接工艺](skills/welding-process/) | 焊接工艺专家 |
 | [木工家具](skills/woodworking-furniture/) | 木工家具专家 |
 
+| [制鞋工艺](skills/shoe-manufacturing/) | 制鞋工艺专家 |
+| [服装车缝](skills/garment-sewing/) | 服装车缝专家 |
+| [LED照明制造](skills/led-lighting-manufacturing/) | LED照明制造专家 |
+| [光伏组件制造](skills/solar-panel-manufacturing/) | 光伏组件制造专家 |
+| [电池包组装](skills/battery-pack-assembly/) | 电池包组装专家 |
+
 ## ⚙️ 设备自动化与维护
 
 | Skill | 一句话介绍 |
@@ -109,6 +115,10 @@
 | [变频器](skills/variable-frequency-drive/) | 变频器专家 |
 | [称重计量](skills/weighing-metrology/) | 称重计量专家 |
 
+| [水处理设备](skills/water-treatment-equipment/) | 水处理设备专家 |
+| [空调维护](skills/air-conditioning-maintenance/) | 空调维护专家 |
+| [电梯维护](skills/elevator-maintenance/) | 电梯维护专家 |
+
 ## 📋 工厂管理与合规
 
 | Skill | 一句话介绍 |
@@ -124,6 +134,9 @@
 | [职业健康](skills/occupational-health/) | 职业健康专家 |
 | [供应商审核](skills/supplier-audit/) | 供应商审核专家 |
 | [仓库管理](skills/warehouse-management/) | 仓库管理专家 |
+
+| [玩具安全检测](skills/toy-safety-testing/) | 玩具安全检测专家 |
+| [食品包装安全](skills/food-packaging-safety/) | 食品包装安全专家 |
 
 ## 🌏 中越与跨境贸易
 

@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **182 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **192 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（29 个）
-- [🏭 制造工艺](#制造工艺)（70 个）
+- [🏭 制造工艺](#制造工艺)（80 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（32 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（15 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
@@ -123,6 +123,16 @@
 | [SMT贴片组装](skills/pcb-assembly-smt/) | SMT贴片组装专家 |
 | [线束加工](skills/cable-wire-harness/) | 线束加工专家 |
 | [电机制造](skills/motor-manufacturing/) | 电机制造专家 |
+| [拉链制造](skills/zipper-manufacturing/) | 拉链制造专家 |
+| [箱包制造](skills/luggage-manufacturing/) | 箱包制造专家 |
+| [雨伞制造](skills/umbrella-manufacturing/) | 雨伞制造专家 |
+| [户外帐篷制造](skills/outdoor-tent-manufacturing/) | 户外帐篷制造专家 |
+| [渔具制造](skills/fishing-tackle-manufacturing/) | 渔具制造专家 |
+| [塑料托盘制造](skills/plastic-pallet-manufacturing/) | 塑料托盘制造专家 |
+| [纽扣辅料制造](skills/button-accessory-manufacturing/) | 纽扣辅料制造专家 |
+| [刷子制造](skills/brush-manufacturing/) | 刷子制造专家 |
+| [保温杯制造](skills/thermos-bottle-manufacturing/) | 保温杯制造专家 |
+| [瓷砖制造](skills/ceramic-tile-manufacturing/) | 瓷砖制造专家 |
 
 ## ⚙️ 设备自动化与维护
 

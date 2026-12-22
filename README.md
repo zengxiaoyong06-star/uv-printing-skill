@@ -1,15 +1,15 @@
 # Skill 库 · 分类目录索引
 
-共 **204 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **214 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（33 个）
-- [🏭 制造工艺](#制造工艺)（83 个）
-- [⚙️ 设备自动化与维护](#设备自动化与维护)（35 个）
-- [📋 工厂管理与合规](#工厂管理与合规)（16 个）
+- [🏭 制造工艺](#制造工艺)（91 个）
+- [⚙️ 设备自动化与维护](#设备自动化与维护)（36 个）
+- [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（18 个）
 - [🤖 AI与内容创作](#AI与内容创作)（8 个）
 - [🌱 生活与学习](#生活与学习)（11 个）
@@ -140,6 +140,14 @@
 | [牙科技工制作](skills/dental-lab-craft/) | 牙科技工制作专家 |
 | [纸杯制造](skills/paper-cup-manufacturing/) | 纸杯制造专家 |
 | [瓶盖制造](skills/plastic-cap-closure/) | 瓶盖制造专家 |
+| [织布工艺](skills/textile-weaving/) | 织布工艺专家 |
+| [针织工艺](skills/knitting-process/) | 针织工艺专家 |
+| [地毯制造](skills/carpet-manufacturing/) | 地毯制造专家 |
+| [仿真花制造](skills/artificial-flower-manufacturing/) | 仿真花制造专家 |
+| [充气制品制造](skills/inflatable-products-manufacturing/) | 充气制品制造专家 |
+| [头盔制造](skills/helmet-manufacturing/) | 头盔制造专家 |
+| [劳保手套制造](skills/work-gloves-manufacturing/) | 劳保手套制造专家 |
+| [口罩制造](skills/mask-manufacturing/) | 口罩制造专家 |
 
 ## ⚙️ 设备自动化与维护
 
@@ -181,6 +189,7 @@
 | [商用厨房设备维护](skills/commercial-kitchen-equipment/) | 商用厨房设备维护专家 |
 | [地暖系统维护](skills/floor-heating-system/) | 地暖系统维护专家 |
 | [泳池维护](skills/swimming-pool-maintenance/) | 泳池维护专家 |
+| [自动扶梯维护](skills/escalator-maintenance/) | 自动扶梯维护专家 |
 
 ## 📋 工厂管理与合规
 
@@ -203,6 +212,7 @@
 | [食品包装安全](skills/food-packaging-safety/) | 食品包装安全专家 |
 | [无尘车间管理](skills/cleanroom-management/) | 无尘车间管理专家 |
 | [危化品仓储管理](skills/hazardous-chemical-storage/) | 危化品仓储管理专家 |
+| [工厂虫害防治](skills/factory-pest-control/) | 工厂虫害防治专家 |
 
 ## 🌏 中越与跨境贸易
 

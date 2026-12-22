@@ -12,6 +12,7 @@ UV 打印工艺结构化 Skill：喷头参数、堵头掉漆排查、白墨光�
 - `skills/toy-manufacturing/` 玩具制造工艺：注塑缺陷、喷涂移印、良率
 - `skills/prepress-check/` 印刷印前检查：字体、出血、专色白墨层
 - `skills/vietnam-life/` 越南生活办事：签证常识、租房、银行、交通
+- `skills/traffic-growth/` 推流/流量增长：冷启动、SEO长尾、AI可读GEO、社群转发、数据复盘
 
 ## Install
 Copy the skill folder you need from `skills/` into your agent skills directory, or point your agent at this repo.

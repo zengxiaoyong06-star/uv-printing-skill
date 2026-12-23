@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **244 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **254 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（36 个）
-- [🏭 制造工艺](#制造工艺)（111 个）
+- [🏭 制造工艺](#制造工艺)（121 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -171,6 +171,16 @@
 | [拉挤成型](skills/pultrusion-process/) | 拉挤成型专家 |
 | [缠绕成型](skills/filament-winding/) | 缠绕成型专家 |
 | [真空灌注成型](skills/vacuum-infusion-molding/) | 真空灌注成型专家 |
+| [离心铸造](skills/centrifugal-casting/) | 离心铸造专家 |
+| [热等静压](skills/hot-isostatic-pressing/) | 热等静压专家 |
+| [液压成形](skills/hydroforming/) | 液压成形专家 |
+| [辊压成型](skills/roll-forming/) | 辊压成型专家 |
+| [旋压成型](skills/spin-forming/) | 旋压成型专家 |
+| [热压罐成型](skills/composite-autoclave-molding/) | 热压罐成型专家 |
+| [反应注射成型](skills/reaction-injection-molding/) | 反应注射成型专家 |
+| [结构发泡成型](skills/structural-foam-molding/) | 结构发泡成型专家 |
+| [嵌件注塑](skills/insert-molding/) | 嵌件注塑专家 |
+| [包胶注塑](skills/overmolding/) | 包胶注塑专家 |
 
 ## ⚙️ 设备自动化与维护
 

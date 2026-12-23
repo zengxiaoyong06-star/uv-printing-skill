@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **254 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **264 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（36 个）
-- [🏭 制造工艺](#制造工艺)（121 个）
+- [🏭 制造工艺](#制造工艺)（131 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -181,6 +181,16 @@
 | [结构发泡成型](skills/structural-foam-molding/) | 结构发泡成型专家 |
 | [嵌件注塑](skills/insert-molding/) | 嵌件注塑专家 |
 | [包胶注塑](skills/overmolding/) | 包胶注塑专家 |
+| [模压成型](skills/compression-molding/) | 模压成型专家 |
+| [传递模塑](skills/transfer-molding/) | 传递模塑专家 |
+| [树脂传递模塑](skills/resin-transfer-molding/) | 树脂传递模塑专家 |
+| [片状模塑料成型](skills/sheet-molding-compound/) | 片状模塑料成型专家 |
+| [金属注射成型](skills/metal-injection-molding/) | 金属注射成型专家 |
+| [陶瓷注射成型](skills/ceramic-injection-molding/) | 陶瓷注射成型专家 |
+| [低压铸造](skills/low-pressure-casting/) | 低压铸造专家 |
+| [挤压铸造](skills/squeeze-casting/) | 挤压铸造专家 |
+| [半固态注射成型](skills/thixomolding/) | 半固态注射成型专家 |
+| [双螺杆混炼造粒](skills/twin-screw-compounding/) | 双螺杆混炼造粒专家 |
 
 ## ⚙️ 设备自动化与维护
 

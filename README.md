@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **264 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **274 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（36 个）
-- [🏭 制造工艺](#制造工艺)（131 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（39 个）
+- [🏭 制造工艺](#制造工艺)（138 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -54,6 +54,9 @@
 | [大幅面喷绘](skills/large-format-inkjet-printing/) | 大幅面喷绘专家 |
 | [热敏纸制造](skills/thermal-paper-manufacturing/) | 热敏纸制造专家 |
 | [数码标签后道](skills/digital-label-finishing/) | 数码标签后道专家 |
+| [热镀锌](skills/hot-dip-galvanizing/) | 热镀锌专家 |
+| [化学镀镍](skills/electroless-nickel/) | 化学镀镍专家 |
+| [热喷涂](skills/thermal-spray/) | 热喷涂专家 |
 
 ## 🏭 制造工艺
 
@@ -191,6 +194,13 @@
 | [挤压铸造](skills/squeeze-casting/) | 挤压铸造专家 |
 | [半固态注射成型](skills/thixomolding/) | 半固态注射成型专家 |
 | [双螺杆混炼造粒](skills/twin-screw-compounding/) | 双螺杆混炼造粒专家 |
+| [重力铸造](skills/gravity-casting/) | 重力铸造专家 |
+| [喷丸强化](skills/shot-peening/) | 喷丸强化专家 |
+| [水刀切割](skills/waterjet-cutting/) | 水刀切割专家 |
+| [等离子切割](skills/plasma-cutting/) | 等离子切割专家 |
+| [玻璃钢化](skills/glass-tempering/) | 玻璃钢化专家 |
+| [陶瓷烧结](skills/ceramic-sintering/) | 陶瓷烧结专家 |
+| [石墨加工](skills/graphite-machining/) | 石墨加工专家 |
 
 ## ⚙️ 设备自动化与维护
 

@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **284 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **294 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
-- [🏭 制造工艺](#制造工艺)（144 个）
+- [🏭 制造工艺](#制造工艺)（154 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -211,6 +211,16 @@
 | [扩散焊接](skills/diffusion-bonding/) | 扩散焊接专家 |
 | [超塑成形](skills/superplastic-forming/) | 超塑成形专家 |
 | [真空复模浇注](skills/vacuum-casting/) | 真空复模浇注专家 |
+| [电阻点焊](skills/resistance-spot-welding/) | 电阻点焊专家 |
+| [埋弧焊](skills/submerged-arc-welding/) | 埋弧焊专家 |
+| [电子束焊接](skills/electron-beam-welding/) | 电子束焊接专家 |
+| [摩擦焊接](skills/friction-welding/) | 摩擦焊接专家 |
+| [冷镦成形](skills/cold-heading/) | 冷镦成形专家 |
+| [滚丝搓丝](skills/thread-rolling/) | 滚丝搓丝专家 |
+| [拉丝拔丝](skills/wire-drawing/) | 拉丝拔丝专家 |
+| [珩磨加工](skills/honing-process/) | 珩磨加工专家 |
+| [拉削加工](skills/broaching-process/) | 拉削加工专家 |
+| [滚花加工](skills/knurling-process/) | 滚花加工专家 |
 
 ## ⚙️ 设备自动化与维护
 

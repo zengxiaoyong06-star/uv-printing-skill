@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **314 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **324 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
-- [🏭 制造工艺](#制造工艺)（174 个）
+- [🏭 制造工艺](#制造工艺)（184 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -241,6 +241,16 @@
 | [超精加工](skills/superfinishing/) | 超精加工专家 |
 | [喷砂处理](skills/shot-blasting/) | 喷砂处理专家 |
 | [去毛刺工艺](skills/deburring-process/) | 去毛刺工艺专家 |
+| [齿轮磨削](skills/gear-grinding/) | 齿轮磨削专家 |
+| [螺纹磨削](skills/thread-grinding/) | 螺纹磨削专家 |
+| [刀具刃磨](skills/tool-grinding/) | 刀具刃磨专家 |
+| [动平衡校正](skills/dynamic-balancing/) | 动平衡校正专家 |
+| [三坐标测量](skills/cmm-inspection/) | 三坐标测量专家 |
+| [硬度检测](skills/hardness-testing/) | 硬度检测专家 |
+| [金相分析](skills/metallographic-analysis/) | 金相分析专家 |
+| [无损检测](skills/nondestructive-testing/) | 无损检测专家 |
+| [表面轮廓测量](skills/surface-profilometry/) | 表面轮廓测量专家 |
+| [齿轮检测](skills/gear-inspection/) | 齿轮检测专家 |
 
 ## ⚙️ 设备自动化与维护
 

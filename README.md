@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **274 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **284 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（39 个）
-- [🏭 制造工艺](#制造工艺)（138 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
+- [🏭 制造工艺](#制造工艺)（144 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -57,6 +57,10 @@
 | [热镀锌](skills/hot-dip-galvanizing/) | 热镀锌专家 |
 | [化学镀镍](skills/electroless-nickel/) | 化学镀镍专家 |
 | [热喷涂](skills/thermal-spray/) | 热喷涂专家 |
+| [磷化处理](skills/phosphating-treatment/) | 磷化处理专家 |
+| [不锈钢钝化](skills/stainless-passivation/) | 不锈钢钝化专家 |
+| [硬铬电镀](skills/hard-chrome-plating/) | 硬铬电镀专家 |
+| [微弧氧化](skills/micro-arc-oxidation/) | 微弧氧化专家 |
 
 ## 🏭 制造工艺
 
@@ -201,6 +205,12 @@
 | [玻璃钢化](skills/glass-tempering/) | 玻璃钢化专家 |
 | [陶瓷烧结](skills/ceramic-sintering/) | 陶瓷烧结专家 |
 | [石墨加工](skills/graphite-machining/) | 石墨加工专家 |
+| [化学蚀刻](skills/chemical-etching/) | 化学蚀刻专家 |
+| [电铸](skills/electroforming/) | 电铸专家 |
+| [激光熔覆](skills/laser-cladding/) | 激光熔覆专家 |
+| [扩散焊接](skills/diffusion-bonding/) | 扩散焊接专家 |
+| [超塑成形](skills/superplastic-forming/) | 超塑成形专家 |
+| [真空复模浇注](skills/vacuum-casting/) | 真空复模浇注专家 |
 
 ## ⚙️ 设备自动化与维护
 

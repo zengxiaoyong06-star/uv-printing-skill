@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **234 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **244 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
-- [🖨️ 印刷与表面处理](#印刷与表面处理)（35 个）
-- [🏭 制造工艺](#制造工艺)（102 个）
+- [🖨️ 印刷与表面处理](#印刷与表面处理)（36 个）
+- [🏭 制造工艺](#制造工艺)（111 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -53,6 +53,7 @@
 | [胶版印刷](skills/offset-printing/) | 胶版印刷专家 |
 | [大幅面喷绘](skills/large-format-inkjet-printing/) | 大幅面喷绘专家 |
 | [热敏纸制造](skills/thermal-paper-manufacturing/) | 热敏纸制造专家 |
+| [数码标签后道](skills/digital-label-finishing/) | 数码标签后道专家 |
 
 ## 🏭 制造工艺
 
@@ -161,6 +162,15 @@
 | [电缆制造](skills/cable-manufacturing/) | 电缆制造专家 |
 | [变压器制造](skills/transformer-manufacturing/) | 变压器制造专家 |
 | [茶叶加工](skills/tea-processing/) | 茶叶加工专家 |
+| [熔模铸造](skills/investment-casting/) | 熔模铸造专家 |
+| [砂型铸造](skills/sand-casting/) | 砂型铸造专家 |
+| [弯管加工](skills/tube-bending/) | 弯管加工专家 |
+| [拉深成型](skills/deep-drawing/) | 拉深成型专家 |
+| [搅拌摩擦焊](skills/friction-stir-welding/) | 搅拌摩擦焊专家 |
+| [钎焊工艺](skills/brazing-soldering/) | 钎焊工艺专家 |
+| [拉挤成型](skills/pultrusion-process/) | 拉挤成型专家 |
+| [缠绕成型](skills/filament-winding/) | 缠绕成型专家 |
+| [真空灌注成型](skills/vacuum-infusion-molding/) | 真空灌注成型专家 |
 
 ## ⚙️ 设备自动化与维护
 

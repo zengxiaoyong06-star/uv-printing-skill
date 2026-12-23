@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **294 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **304 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
-- [🏭 制造工艺](#制造工艺)（154 个）
+- [🏭 制造工艺](#制造工艺)（164 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -221,6 +221,16 @@
 | [珩磨加工](skills/honing-process/) | 珩磨加工专家 |
 | [拉削加工](skills/broaching-process/) | 拉削加工专家 |
 | [滚花加工](skills/knurling-process/) | 滚花加工专家 |
+| [滚齿加工](skills/gear-hobbing/) | 滚齿加工专家 |
+| [无心磨削](skills/centerless-grinding/) | 无心磨削专家 |
+| [内圆磨削](skills/internal-grinding/) | 内圆磨削专家 |
+| [电解加工](skills/electrochemical-machining/) | 电解加工专家 |
+| [磨粒流加工](skills/abrasive-flow-machining/) | 磨粒流加工专家 |
+| [激光打标](skills/laser-marking/) | 激光打标专家 |
+| [铆接工艺](skills/riveting-process/) | 铆接工艺专家 |
+| [压铆连接](skills/clinching-process/) | 压铆连接专家 |
+| [包边工艺](skills/hemming-process/) | 包边工艺专家 |
+| [内高压成形模具](skills/tube-hydroforming-die/) | 内高压成形模具专家 |
 
 ## ⚙️ 设备自动化与维护
 

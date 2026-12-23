@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **304 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **314 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
-- [🏭 制造工艺](#制造工艺)（164 个）
+- [🏭 制造工艺](#制造工艺)（174 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -231,6 +231,16 @@
 | [压铆连接](skills/clinching-process/) | 压铆连接专家 |
 | [包边工艺](skills/hemming-process/) | 包边工艺专家 |
 | [内高压成形模具](skills/tube-hydroforming-die/) | 内高压成形模具专家 |
+| [插齿加工](skills/gear-shaping/) | 插齿加工专家 |
+| [剃齿加工](skills/gear-shaving/) | 剃齿加工专家 |
+| [外圆磨削](skills/cylindrical-grinding/) | 外圆磨削专家 |
+| [平面磨削](skills/surface-grinding/) | 平面磨削专家 |
+| [花键加工](skills/spline-machining/) | 花键加工专家 |
+| [深孔钻削](skills/deep-hole-drilling/) | 深孔钻削专家 |
+| [研磨加工](skills/lapping-process/) | 研磨加工专家 |
+| [超精加工](skills/superfinishing/) | 超精加工专家 |
+| [喷砂处理](skills/shot-blasting/) | 喷砂处理专家 |
+| [去毛刺工艺](skills/deburring-process/) | 去毛刺工艺专家 |
 
 ## ⚙️ 设备自动化与维护
 

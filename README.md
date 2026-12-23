@@ -1,13 +1,13 @@
 # Skill 库 · 分类目录索引
 
-共 **324 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
+共 **334 个**开源 Agent Skill（MIT），按分类整理。每个 skill 含 SKILL.md + 参数体系 taxonomy + 预设库 presets，参数/法规标待核实、不编数值。
 
 网站：https://uvshifu.us.ci （UV牛马粮站 · UV技术交流 · 免费开源工具）
 
 ## 分类总览
 
 - [🖨️ 印刷与表面处理](#印刷与表面处理)（43 个）
-- [🏭 制造工艺](#制造工艺)（184 个）
+- [🏭 制造工艺](#制造工艺)（194 个）
 - [⚙️ 设备自动化与维护](#设备自动化与维护)（39 个）
 - [📋 工厂管理与合规](#工厂管理与合规)（17 个）
 - [🌏 中越与跨境贸易](#中越与跨境贸易)（19 个）
@@ -251,6 +251,16 @@
 | [无损检测](skills/nondestructive-testing/) | 无损检测专家 |
 | [表面轮廓测量](skills/surface-profilometry/) | 表面轮廓测量专家 |
 | [齿轮检测](skills/gear-inspection/) | 齿轮检测专家 |
+| [泄漏检测](skills/leak-testing/) | 泄漏检测专家 |
+| [光学测量](skills/optical-measurement/) | 光学测量专家 |
+| [扭矩检测](skills/torque-testing/) | 扭矩检测专家 |
+| [疲劳试验](skills/fatigue-testing/) | 疲劳试验专家 |
+| [拉伸试验](skills/tensile-testing/) | 拉伸试验专家 |
+| [冲击试验](skills/impact-testing/) | 冲击试验专家 |
+| [腐蚀试验](skills/corrosion-testing/) | 腐蚀试验专家 |
+| [振动试验](skills/vibration-testing/) | 振动试验专家 |
+| [冷热循环试验](skills/thermal-cycling-testing/) | 冷热循环试验专家 |
+| [盐雾试验](skills/salt-spray-testing/) | 盐雾试验专家 |
 
 ## ⚙️ 设备自动化与维护
 
